@@ -1,0 +1,26 @@
+# Môi trường cục bộ
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*.pem
+*.log
+# Nhật ký đầu vào và bản thảo
+data/raw/
+*.gz
+*.zip
+*.docx
+*.pdf
+*.tar
+*.7z
+*.bak
+~$*

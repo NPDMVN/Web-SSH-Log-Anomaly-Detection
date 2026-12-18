@@ -1,0 +1,226 @@
+{
+  "web_best_model": "PCA (Reconstruction Error)",
+  "ssh_best_model": "DBSCAN (Core Distance)",
+  "web_error_analysis_best": {
+    "by_attack_type": {
+      "dirb_scan": {
+        "total": 158,
+        "flagged_as_attack": 158,
+        "rate_pct": 100.0
+      },
+      "normal": {
+        "total": 5610,
+        "flagged_as_attack": 3,
+        "rate_pct": 0.05
+      },
+      "service_scan": {
+        "total": 2,
+        "flagged_as_attack": 0,
+        "rate_pct": 0.0
+      },
+      "webshell_rce": {
+        "total": 6,
+        "flagged_as_attack": 0,
+        "rate_pct": 0.0
+      },
+      "wpscan": {
+        "total": 6,
+        "flagged_as_attack": 5,
+        "rate_pct": 83.33
+      }
+    },
+    "fp_summary": {
+      "count": 3,
+      "by_host": {
+        "webserver": 2,
+        "intranet_server": 1
+      },
+      "mean_req_or_event": 3.0
+    },
+    "fn_summary": {
+      "count": 9,
+      "by_attack_type": {
+        "webshell_rce": 6,
+        "service_scan": 2,
+        "wpscan": 1
+      }
+    }
+  },
+  "web_detection_all_models": {
+    "Isolation Forest": {
+      "dirb_scan": {
+        "total": 158,
+        "flagged_as_attack": 157,
+        "rate_pct": 99.37
+      },
+      "normal": {
+        "total": 5610,
+        "flagged_as_attack": 36,
+        "rate_pct": 0.64
+      },
+      "service_scan": {
+        "total": 2,
+        "flagged_as_attack": 1,
+        "rate_pct": 50.0
+      },
+      "webshell_rce": {
+        "total": 6,
+        "flagged_as_attack": 1,
+        "rate_pct": 16.67
+      },
+      "wpscan": {
+        "total": 6,
+        "flagged_as_attack": 4,
+        "rate_pct": 66.67
+      }
+    },
+    "PCA (Reconstruction Error)": {
+      "dirb_scan": {
+        "total": 158,
+        "flagged_as_attack": 158,
+        "rate_pct": 100.0
+      },
+      "normal": {
+        "total": 5610,
+        "flagged_as_attack": 3,
+        "rate_pct": 0.05
+      },
+      "service_scan": {
+        "total": 2,
+        "flagged_as_attack": 0,
+        "rate_pct": 0.0
+      },
+      "webshell_rce": {
+        "total": 6,
+        "flagged_as_attack": 0,
+        "rate_pct": 0.0
+      },
+      "wpscan": {
+        "total": 6,
+        "flagged_as_attack": 5,
+        "rate_pct": 83.33
+      }
+    },
+    "K-Means (Centroid Distance)": {
+      "dirb_scan": {
+        "total": 158,
+        "flagged_as_attack": 157,
+        "rate_pct": 99.37
+      },
+      "normal": {
+        "total": 5610,
+        "flagged_as_attack": 3,
+        "rate_pct": 0.05
+      },
+      "service_scan": {
+        "total": 2,
+        "flagged_as_attack": 0,
+        "rate_pct": 0.0
+      },
+      "webshell_rce": {
+        "total": 6,
+        "flagged_as_attack": 0,
+        "rate_pct": 0.0
+      },
+      "wpscan": {
+        "total": 6,
+        "flagged_as_attack": 5,
+        "rate_pct": 83.33
+      }
+    },
+    "DBSCAN (Core Distance)": {
+      "dirb_scan": {
+        "total": 158,
+        "flagged_as_attack": 157,
+        "rate_pct": 99.37
+      },
+      "normal": {
+        "total": 5610,
+        "flagged_as_attack": 3,
+        "rate_pct": 0.05
+      },
+      "service_scan": {
+        "total": 2,
+        "flagged_as_attack": 0,
+        "rate_pct": 0.0
+      },
+      "webshell_rce": {
+        "total": 6,
+        "flagged_as_attack": 0,
+        "rate_pct": 0.0
+      },
+      "wpscan": {
+        "total": 6,
+        "flagged_as_attack": 4,
+        "rate_pct": 66.67
+      }
+    }
+  },
+  "ssh_error_analysis_best": {
+    "by_attack_type": {
+      "normal_ssh": {
+        "total": 41,
+        "flagged_as_attack": 1,
+        "rate_pct": 2.44
+      },
+      "ssh_banner_scan": {
+        "total": 50,
+        "flagged_as_attack": 49,
+        "rate_pct": 98.0
+      },
+      "ssh_bruteforce_high": {
+        "total": 420,
+        "flagged_as_attack": 420,
+        "rate_pct": 100.0
+      },
+      "ssh_bruteforce_probe": {
+        "total": 266,
+        "flagged_as_attack": 266,
+        "rate_pct": 100.0
+      }
+    },
+    "fp_summary": {
+      "count": 1,
+      "by_host": {},
+      "mean_req_or_event": 4.0
+    },
+    "fn_summary": {
+      "count": 1,
+      "by_attack_type": {
+        "ssh_banner_scan": 1
+      }
+    }
+  },
+  "explainability": {
+    "web_top_zscore": {
+      "err_404_ratio": 39.803,
+      "req_count": 7.981,
+      "req_per_active_sec": 6.354,
+      "active_span": 4.374,
+      "iat_mean": 1.353,
+      "resp_bytes_mean": 1.306,
+      "resp_bytes_std": 0.883,
+      "post_head_ratio": 0.848
+    },
+    "web_top_rf_importance_pct": {
+      "err_404_ratio": 26.45,
+      "req_per_active_sec": 18.89,
+      "req_count": 14.06,
+      "active_span": 11.5,
+      "resp_bytes_mean": 8.45,
+      "iat_mean": 8.08,
+      "iat_std": 4.59,
+      "sensitive_path_ratio": 1.82
+    },
+    "ssh_top_rf_importance_pct": {
+      "event_count": 24.69,
+      "iat_std": 15.35,
+      "active_span": 12.44,
+      "fail_ratio": 9.34,
+      "iat_mean": 7.9,
+      "pam_fail_count": 6.44,
+      "rev_dns_fail_count": 4.81,
+      "event_rate": 4.52
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "web": {
+    "fox": {
+      "scenario": "fox",
+      "access_files_count": 20,
+      "total_raw_lines": 522221,
+      "parsed_lines": 521269,
+      "labeled_attack_lines": 410841,
+      "total_windows": 25277,
+      "normal_windows": 25151,
+      "attack_windows": 126,
+      "attack_window_pct": 0.498,
+      "attack_types_windows": {
+        "normal": 25151,
+        "dirb_scan": 116,
+        "webshell_rce": 5,
+        "wpscan": 3,
+        "service_scan": 2
+      },
+      "raw_attack_label_lines": {
+        "service_scan": 12,
+        "foothold": 410837,
+        "attacker_http": 410831,
+        "wpscan": 4764,
+        "dirb": 406045,
+        "webshell_upload": 3,
+        "webshell_cmd": 17,
+        "escalate": 4
+      },
+      "time_min": "2022-01-14 23:20:10",
+      "time_max": "2022-01-19 15:11:50"
+    },
+    "harrison": {
+      "scenario": "harrison",
+      "access_files_count": 20,
+      "total_raw_lines": 549006,
+      "parsed_lines": 548203,
+      "labeled_attack_lines": 415376,
+      "total_windows": 25313,
+      "normal_windows": 25141,
+      "attack_windows": 172,
+      "attack_window_pct": 0.679,
+      "attack_types_windows": {
+        "normal": 25141,
+        "dirb_scan": 158,
+        "wpscan": 6,
+        "webshell_rce": 6,
+        "service_scan": 2
+      },
+      "raw_attack_label_lines": {
+        "service_scan": 12,
+        "foothold": 415372,
+        "attacker_http": 415366,
+        "wpscan": 4840,
+        "dirb": 410507,
+        "webshell_upload": 3,
+        "webshell_cmd": 14,
+        "escalate": 4
+      },
+      "time_min": "2022-02-03 22:29:10",
+      "time_max": "2022-02-08 14:51:40"
+    }
+  },
+  "web_splits": {
+    "0": {
+      "test": 5610,
+      "train": 35794,
+      "val": 8888
+    },
+    "1": {
+      "test": 172,
+      "train": 0,
+      "val": 126
+    }
+  },
+  "ssh": {
+    "total_raw_lines": 655147,
+    "parsed_lines": 542861,
+    "total_windows_all": 22325,
+    "ambiguous_dropped": 987,
+    "total_windows_labeled": 21338,
+    "normal_windows": 201,
+    "attack_windows": 21137,
+    "attack_window_pct": 99.058,
+    "attack_types_windows": {
+      "ssh_bruteforce_high": 16017,
+      "ssh_bruteforce_probe": 4547,
+      "ssh_banner_scan": 573,
+      "normal_ssh": 201
+    }
+  }
+}
